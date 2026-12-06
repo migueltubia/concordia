@@ -60,7 +60,7 @@
   "bytes": 1007616
  },
  "arg/2026": {
-  "huella": "9b572edfdaf025c7f73199b3f8420c9c035b857274571aab8adf041e133f4ce1",
+  "huella": "6bad1a351d9dd6fc51243bd649b9fff16b0b05b9fb126939732664752a640f82",
   "fuente": "arg",
   "anio": 2026,
   "votaciones": 328,
@@ -124,12 +124,12 @@
   "bytes": 1708032
  },
  "bra/2026": {
-  "huella": "0c6045805d87c98cb84de5ce8fb2fc92ad98c7def52d4fc74b780a8adc081aa7",
+  "huella": "3e6ac213fd0b6a89d0377ea2b685be81ed82db3cdd7cd9ec9760e1a983660e16",
   "fuente": "bra",
   "anio": 2026,
-  "votaciones": 268,
-  "asuntos": 155,
-  "bytes": 790528
+  "votaciones": 280,
+  "asuntos": 161,
+  "bytes": 827392
  },
  "can/2019": {
   "huella": "3e10e1fed36304fa342d3c759495ce596d834507df271ab40c9fa2b8b7d3c753",
@@ -188,12 +188,12 @@
   "bytes": 212992
  },
  "can/2026": {
-  "huella": "c8ab4dd4481eac80edf923d1b07426000a12e5fd2bb32853140452bcca76b079",
+  "huella": "715773743e1f3c3cdf9dbe0ce276458e0084210960430a82669cb097921586a5",
   "fuente": "can",
   "anio": 2026,
-  "votaciones": 150,
-  "asuntos": 89,
-  "bytes": 360448
+  "votaciones": 180,
+  "asuntos": 97,
+  "bytes": 393216
  },
  "che/2019": {
   "huella": "10f625049edab8377e501bec68a791227d91852c347d51c1b7d9f490ff159578",
@@ -252,12 +252,12 @@
   "bytes": 1667072
  },
  "che/2026": {
-  "huella": "cd851ed6198ec91e322cfb0f1171736a050c5de87a6db019c9d1ef5e111c910d",
+  "huella": "6a2d9ec0c86e0b00921d21c2a9843afd222201ae621ca4837a28477df869c73b",
   "fuente": "che",
   "anio": 2026,
-  "votaciones": 1126,
-  "asuntos": 501,
-  "bytes": 1589248
+  "votaciones": 1275,
+  "asuntos": 506,
+  "bytes": 1744896
  },
  "chl/2019": {
   "huella": "cb85b50b0ff97fd4909dfe83b20ca9e444ce44eaad595ed410fd9a0104437b39",
@@ -316,12 +316,12 @@
   "bytes": 3289088
  },
  "chl/2026": {
-  "huella": "e7bb6a1d204b4bde80c3e79c42c99668ded95eaf24f6f76d4519bc97b734b542",
+  "huella": "ab697f4867d08f636a81b0c639d656132c10ca6868e580cf929897cff2c7ab8c",
   "fuente": "chl",
   "anio": 2026,
-  "votaciones": 2347,
-  "asuntos": 719,
-  "bytes": 4808704
+  "votaciones": 2370,
+  "asuntos": 738,
+  "bytes": 4849664
  },
  "cze/2019": {
   "huella": "4a011097207fff6714ad881dbf39d8214256c8ac5ada7b73949c3c5c657992bf",
@@ -380,12 +380,12 @@
   "bytes": 2437120
  },
  "cze/2026": {
-  "huella": "84df9d5513465cb644b2aae7d92966b705399bdf7c3335f7a41f646a81bd310e",
+  "huella": "48fbbb70c024007a5f5d1caae9541b14f595c7e2379c731d5c26747d65b4ba60",
   "fuente": "cze",
   "anio": 2026,
-  "votaciones": 2772,
-  "asuntos": 219,
-  "bytes": 2859008
+  "votaciones": 3056,
+  "asuntos": 234,
+  "bytes": 3141632
  },
  "deu/2019": {
   "huella": "95ffc194994911e23e39009ac30f8997d56ffdfb1a441c18faca29f7cb5898c3",
@@ -444,12 +444,12 @@
   "bytes": 352256
  },
  "deu/2026": {
-  "huella": "af3d40a2003e39a30ec71fcfbe453012667b345a2f2262fda782c72709ee52b2",
+  "huella": "979c89064f635cb5fa7527b2a6e180e1a4c890eb1a19f9c0a964e64de15d6bb7",
   "fuente": "deu",
   "anio": 2026,
-  "votaciones": 55,
-  "asuntos": 50,
-  "bytes": 299008
+  "votaciones": 57,
+  "asuntos": 52,
+  "bytes": 303104
  },
  "dnk/2019": {
   "huella": "0da9fbcb3f997afd53c1abecf8f42ff9c318245fd236595e9861133841b62107",
@@ -508,12 +508,12 @@
   "bytes": 933888
  },
  "dnk/2026": {
-  "huella": "0eb162d604d76c40b2c6eadcddd805954db26d537694475e01e3ecce63aa98f2",
+  "huella": "73006b73a951cc7abc5429496c15d27e063a9bbe88a5044cea9812646f18a946",
   "fuente": "dnk",
   "anio": 2026,
-  "votaciones": 79,
-  "asuntos": 79,
-  "bytes": 323584
+  "votaciones": 103,
+  "asuntos": 103,
+  "bytes": 368640
  },
  "esp/2012": {
   "huella": "5198965d08081a1110ab93fe4245023c2aeabcdd182c8e0f4e1fc9f061c7a7a0",
@@ -820,12 +820,12 @@
   "bytes": 700416
  },
  "fin/2026": {
-  "huella": "9d58efda7827b6ca525c973f467828bf0fb262a76ab7bfca2838c798641e7002",
+  "huella": "f2fa876caeb549a2a260c5e16785ebdf466c671233194654b2c0a4efb294eb0d",
   "fuente": "fin",
   "anio": 2026,
-  "votaciones": 302,
-  "asuntos": 106,
-  "bytes": 516096
+  "votaciones": 327,
+  "asuntos": 116,
+  "bytes": 548864
  },
  "fra/2019": {
   "huella": "e4004ebf7217ad1f5c25328962c4662c91be894d7f62839b0933bd0abedbd12f",
@@ -884,12 +884,12 @@
   "bytes": 9224192
  },
  "fra/2026": {
-  "huella": "28b22b8e3770a5141acc33bb3a530bd49c2d9233cddfca11462724715d876109",
+  "huella": "5b15722a06f655070f9513bdc40a9ec03f9ff25018e571e93fb043b263fad4f6",
   "fuente": "fra",
   "anio": 2026,
-  "votaciones": 5228,
-  "asuntos": 144,
-  "bytes": 10788864
+  "votaciones": 5415,
+  "asuntos": 156,
+  "bytes": 11169792
  },
  "gbr/2016": {
   "huella": "d9c0ef4bc016d331606315b8c7f93b9ef97b505d5295fee4bb6f422bd05f292e",
@@ -972,12 +972,12 @@
   "bytes": 901120
  },
  "gbr/2026": {
-  "huella": "3a8c27d0ac4eb175c786c6c5437ec32c152d2a88f7179dab019277da68c168c5",
+  "huella": "332a31bc09b26da617177369b3d064b225962e09166e605c777cc100602ebe1b",
   "fuente": "gbr",
   "anio": 2026,
-  "votaciones": 258,
-  "asuntos": 109,
-  "bytes": 774144
+  "votaciones": 275,
+  "asuntos": 113,
+  "bytes": 827392
  },
  "irl/2019": {
   "huella": "205b92e9cf76b711b252482fde3f1dd5b488ee77f827937ed50303a16584534e",
@@ -1036,12 +1036,12 @@
   "bytes": 684032
  },
  "irl/2026": {
-  "huella": "0611c8c8775bae4cb75908f7f2093e1a10634c7ec40a481540eb0fb68a9b5036",
+  "huella": "bcfa65401ea86ae83e8da7e72ef430d9830746bf14bfc6e3cd83a5e5cf812321",
   "fuente": "irl",
   "anio": 2026,
-  "votaciones": 391,
-  "asuntos": 178,
-  "bytes": 790528
+  "votaciones": 396,
+  "asuntos": 180,
+  "bytes": 815104
  },
  "mex/2019": {
   "huella": "62148fd36297bd0a0b87cd18daddf1562dca3304fa53caa9a3742a031aa5432a",
@@ -1100,12 +1100,12 @@
   "bytes": 598016
  },
  "mex/2026": {
-  "huella": "17aa2ba4de8576535fb0d0ca1a88b41e3261aa94dc69676dd8fcf763436c8a26",
+  "huella": "c71d2273d32e9b74aa1f71ce6d8212ec5444ab5cc3868c5a3ef2852bd3cadfcd",
   "fuente": "mex",
   "anio": 2026,
-  "votaciones": 103,
-  "asuntos": 89,
-  "bytes": 450560
+  "votaciones": 114,
+  "asuntos": 97,
+  "bytes": 483328
  },
  "nld/2019": {
   "huella": "4e60e25635f73c7ef3f261d0b62d53d0cc8aa2410a36fa4e1026ca85dfbfe4cf",
@@ -1164,12 +1164,12 @@
   "bytes": 9211904
  },
  "nld/2026": {
-  "huella": "e1f7af13ac45a158494091bcaee5bb4572d5969a3e93f34045c937d41a378b75",
+  "huella": "8af697b75c302f51a7dfde39d9d69162cfe6e53c7ab020dce6a83aba6aedb82a",
   "fuente": "nld",
   "anio": 2026,
-  "votaciones": 5142,
-  "asuntos": 4613,
-  "bytes": 11227136
+  "votaciones": 5280,
+  "asuntos": 4751,
+  "bytes": 11538432
  },
  "nor/2019": {
   "huella": "0b208d55959f5847ebe6479e5debb25e81e5b46fd59785d5a8a50677cb2322fd",
@@ -1228,12 +1228,12 @@
   "bytes": 3862528
  },
  "nor/2026": {
-  "huella": "6e042d2f59079fb4528eea292d5ecb430e6b8d978c7ea15a9acdfbd447254efd",
+  "huella": "1fd5c0ed3f928d80dbd04755089ed77f1ad61bbe6aeb26a691ce911e4cde8f0e",
   "fuente": "nor",
   "anio": 2026,
-  "votaciones": 1955,
-  "asuntos": 451,
-  "bytes": 2502656
+  "votaciones": 2058,
+  "asuntos": 477,
+  "bytes": 2629632
  },
  "onu/1946": {
   "huella": "8e39e8a9f8c1bbfffd63db3156b90911858fe6aba62eea79573f682d61e1dac4",
@@ -1908,7 +1908,7 @@
   "bytes": 4583424
  },
  "pol/2023": {
-  "huella": "3292505a8d345cc4676996c363a0cd439913c2a0bce614c8ec7147cce6dbb270",
+  "huella": "38e42095338063640133e60f8ac027f32ed50e5e92e6e1a6341378be32ab967f",
   "fuente": "pol",
   "anio": 2023,
   "votaciones": 2037,
@@ -1932,12 +1932,12 @@
   "bytes": 3559424
  },
  "pol/2026": {
-  "huella": "6d618c661d67ca529075527b67efa0da1897ff54f733ad1edea95ab5b5e6c2be",
+  "huella": "d156c41fd243be877215934f7e824de39f9e5cf0a8515bd29c811c55c6ad1e6d",
   "fuente": "pol",
   "anio": 2026,
-  "votaciones": 2198,
-  "asuntos": 520,
-  "bytes": 4366336
+  "votaciones": 2431,
+  "asuntos": 545,
+  "bytes": 4792320
  },
  "swe/2019": {
   "huella": "cf87ffd031b27fcf778e9f14c1df76764f76ee2e8e5a36787b53962fd4637703",
@@ -1996,12 +1996,12 @@
   "bytes": 1904640
  },
  "swe/2026": {
-  "huella": "4c3b9729787966f1a2f18f21c23218136a9b4ea1636861e85da34fda346606ae",
+  "huella": "f080b7f7a264e59c60e414b663f8f4d8c018c5dd734e2344a5e5d4fb0b15c22f",
   "fuente": "swe",
   "anio": 2026,
-  "votaciones": 733,
-  "asuntos": 728,
-  "bytes": 2539520
+  "votaciones": 735,
+  "asuntos": 730,
+  "bytes": 2547712
  },
  "ukr/2019": {
   "huella": "d5e7656fd802b4dacac1476caabfa896d55d711eb9e3a599d37ec7dd97d8c57d",
@@ -2052,7 +2052,7 @@
   "bytes": 5193728
  },
  "ukr/2025": {
-  "huella": "d18c799b3aa64b7ed828fcbe50540fe961375bc213de021a3af19d0b9729de0e",
+  "huella": "34bfb420fc7b716ef14bde20ce3d4435a9a5c37e2dd75fb42637f91796ecbf4c",
   "fuente": "ukr",
   "anio": 2025,
   "votaciones": 2278,
@@ -2060,12 +2060,12 @@
   "bytes": 5107712
  },
  "ukr/2026": {
-  "huella": "bcf682742925d57fc66dd29b327177073b680a4faf6b9fce53cc6f023278eab4",
+  "huella": "f18c0a2df830a58ab538d7ee10ce425bde67a529b589e3cfc2d545217dab6772",
   "fuente": "ukr",
   "anio": 2026,
-  "votaciones": 1357,
-  "asuntos": 427,
-  "bytes": 3080192
+  "votaciones": 1485,
+  "asuntos": 484,
+  "bytes": 3375104
  },
  "usa/2001": {
   "huella": "cc0b9d797b1a602537a8cabde677780f2db2a4bd6b28da63ea9e33ddd4f4a1ef",
@@ -2268,11 +2268,11 @@
   "bytes": 2068480
  },
  "usa/2026": {
-  "huella": "e937054727d81150845d1f0898768277ce0323b4b9e0f2c757630549e1e0eb49",
+  "huella": "5a028490b4413b0846caa723e0a456667d51a7fe24128f92d52d6d4422bb585a",
   "fuente": "usa",
   "anio": 2026,
-  "votaciones": 605,
-  "asuntos": 318,
-  "bytes": 1339392
+  "votaciones": 631,
+  "asuntos": 332,
+  "bytes": 1388544
  }
 }
