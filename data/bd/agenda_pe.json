@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:39:01+00:00",
+ "actualizado": "2026-12-13T20:12:44+00:00",
  "plenos": [
   {
    "fecha": "2026-12-14",
@@ -24,7 +24,7 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-67",
-   "orden": 5.0,
+   "orden": 7.0,
    "titulo": "Directiva sobre servicios de pago en el mercado interior",
    "titulo_en": "Directive on payment services in the Internal Market",
    "informe": "A10-0323/2026",
@@ -36,10 +36,46 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-66",
-   "orden": 6.0,
-   "titulo": "Reglamento sobre servicios de pago en el mercado interior",
+   "orden": 8.0,
+   "titulo": "Reglamento relativo a los servicios de pago en el mercado interior",
    "titulo_en": "Regulation on payment services in the Internal Market",
    "informe": "A10-0322/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-103",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-103",
+   "orden": 9.0,
+   "titulo": "Nombramiento del presidente del Banco Central Europeo",
+   "titulo_en": "Appointment of the President of the European Central Bank",
+   "informe": "A10-0337/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-105",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-105",
+   "orden": 10.0,
+   "titulo": "Nombramiento de un miembro del Comité Ejecutivo del Banco Central Europeo",
+   "titulo_en": "Appointment of a member of the Executive Board of the European Central Bank",
+   "informe": "A10-0338/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-104",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-104",
+   "orden": 11.0,
+   "titulo": "Nombramiento de un miembro del Comité Ejecutivo del Banco Central Europeo",
+   "titulo_en": "Appointment of a member of the Executive Board of the European Central Bank",
+   "informe": "A10-0339/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
    "relaciones": []
   },
@@ -48,9 +84,9 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-42",
-   "orden": 7.0,
+   "orden": 12.0,
    "titulo": "Lucha contra los abusos sexuales y la explotación sexual de los menores y el material de abuso sexual de menores (versión refundida)",
-   "titulo_en": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+   "titulo_en": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)",
    "informe": "A10-0097/2025",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
    "relaciones": []
@@ -60,7 +96,7 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-78",
-   "orden": 8.0,
+   "orden": 13.0,
    "titulo": "Valores revisados de los parámetros de referencia de calor y combustible para el período 2026-2030",
    "titulo_en": "Revised heat and fuel benchmark values for 2026-2030",
    "informe": "A10-0276/2026",
@@ -72,7 +108,7 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-56",
-   "orden": 9.0,
+   "orden": 14.0,
    "titulo": "Normas de comportamiento en materia de emisiones de CO2 de los vehículos ligeros nuevos y etiquetado de los vehículos",
    "titulo_en": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
    "informe": "A10-0315/2026",
@@ -84,7 +120,7 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-57",
-   "orden": 10.0,
+   "orden": 15.0,
    "titulo": "Vehículos de empresa limpios",
    "titulo_en": "Clean corporate vehicles",
    "informe": "A10-0316/2026",
@@ -96,7 +132,7 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-18",
-   "orden": 11.0,
+   "orden": 16.0,
    "titulo": "Simplificación de los requisitos técnicos y los procedimientos de ensayo de los vehículos de motor (paquete ómnibus IX sobre automoción)",
    "titulo_en": "Simplification of technical requirements and testing procedures for motor vehicles (Omnibus IX on automotive)",
    "informe": "A10-0303/2026",
@@ -108,7 +144,7 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-62",
-   "orden": 12.0,
+   "orden": 17.0,
    "titulo": "Exención de determinados vehículos eléctricos de la categoría N2 del requisito relativo a la instalación y utilización de un dispositivo de limitación de velocidad (paquete ómnibus IX sobre automoción)",
    "titulo_en": "Exemption of certain N2 electric vehicles from the requirement to install and use a speed limitation device (Omnibus IX on automotive)",
    "informe": "A10-0285/2026",
@@ -120,10 +156,10 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-49",
-   "orden": 13.0,
+   "orden": 18.0,
    "titulo": "Simplificación de determinados requisitos y reducción de la carga administrativa en la legislación sobre residuos y emisiones industriales (paquete ómnibus VIII sobre legislación medioambiental)",
    "titulo_en": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
-   "informe": null,
+   "informe": "A10-0329/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
    "relaciones": []
   },
@@ -132,10 +168,58 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-48",
-   "orden": 14.0,
+   "orden": 19.0,
    "titulo": "Simplificación de determinados requisitos y reducción de la carga administrativa en los ámbitos de las pilas y baterías y de la notificación de las emisiones industriales (paquete ómnibus VIII sobre legislación medioambiental)",
    "titulo_en": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
+   "informe": "A10-0327/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-83",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-83",
+   "orden": 20.0,
+   "titulo": "Suspensión de la aplicación de las normas relativas a la responsabilidad ampliada del productor en relación con las pilas y baterías y sus residuos y los envases y residuos de envases (Ómnibus VIII sobre legislación medioambiental)",
+   "titulo_en": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
+   "informe": "A10-0266/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-45",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-45",
+   "orden": 21.0,
+   "titulo": "Plan de acción de la Unión sobre enfermedades raras",
+   "titulo_en": "EU rare disease action plan",
+   "informe": "A10-0292/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-89",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-89",
+   "orden": 22.0,
+   "titulo": "Oposición con arreglo al artículo 115, apartados 2 y 3 y apartado 4, letra c), del Reglamento interno: límites máximos de residuos para el acetamiprid",
+   "titulo_en": "Objection pursuant to Rule 115(2) and (3), and 4(c): maximum residue levels for acetamiprid",
    "informe": null,
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-15-OJ-ITM-V-88",
+   "fecha": "2026-12-15",
+   "lugar": "Estrasburgo",
+   "punto": "V-88",
+   "orden": 23.0,
+   "titulo": "Oposición con arreglo al artículo 115, apartados 2 y 3 y apartado 4, letra c), del Reglamento interno: límites máximos de residuos para el cicloxidim, el etofumesato, el folpet, el mepicuat y el quinmerac",
+   "titulo_en": "Objection pursuant to Rule 115(2) and (3), and 4(c): maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac",
+   "informe": "B10-0550/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
    "relaciones": []
   },
@@ -144,10 +228,10 @@
    "fecha": "2026-12-15",
    "lugar": "Estrasburgo",
    "punto": "V-75",
-   "orden": 15.0,
+   "orden": 24.0,
    "titulo": "Restablecimiento del Estado de Derecho y de los valores fundamentales de la Unión en Hungría (a raíz de las elecciones legislativas de 2026)",
    "titulo_en": "Restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections)",
-   "informe": null,
+   "informe": "B10-0551/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
    "relaciones": [
     {
@@ -159,86 +243,83 @@
    ]
   },
   {
-   "id": "MTG-PL-2026-12-15-OJ-ITM-V-84",
-   "fecha": "2026-12-15",
-   "lugar": "Estrasburgo",
-   "punto": "V-84",
-   "orden": 16.0,
-   "titulo": "(ECON 07/12) Nombramiento del presidente del Banco Central Europeo",
-   "titulo_en": "(ECON 07/12) Appointment of the President of the European Central Bank",
-   "informe": null,
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "relaciones": []
-  },
-  {
-   "id": "MTG-PL-2026-12-15-OJ-ITM-V-85",
-   "fecha": "2026-12-15",
-   "lugar": "Estrasburgo",
-   "punto": "V-85",
-   "orden": 17.0,
-   "titulo": "(ECON 07/12) Nombramiento de un miembro del Comité Ejecutivo del Banco Central Europeo",
-   "titulo_en": "(ECON 07/12) Appointment of a Member of the Executive Board of the European Central Bank",
-   "informe": null,
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "relaciones": []
-  },
-  {
-   "id": "MTG-PL-2026-12-15-OJ-ITM-V-86",
-   "fecha": "2026-12-15",
-   "lugar": "Estrasburgo",
-   "punto": "V-86",
-   "orden": 18.0,
-   "titulo": "(ECON 07/12) Nombramiento de un miembro del Comité Ejecutivo del Banco Central Europeo",
-   "titulo_en": "(ECON 07/12) Appointment of a Member of the Executive Board of the European Central Bank",
-   "informe": null,
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "relaciones": []
-  },
-  {
-   "id": "MTG-PL-2026-12-15-OJ-ITM-V-47",
-   "fecha": "2026-12-15",
-   "lugar": "Estrasburgo",
-   "punto": "V-47",
-   "orden": 19.0,
-   "titulo": "Deliberaciones de la Comisión de Peticiones durante el año 2025",
-   "titulo_en": "Deliberations of the Committee on Petitions in 2025",
-   "informe": null,
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "relaciones": []
-  },
-  {
-   "id": "MTG-PL-2026-12-15-OJ-ITM-V-61",
-   "fecha": "2026-12-15",
-   "lugar": "Estrasburgo",
-   "punto": "V-61",
-   "orden": 20.0,
-   "titulo": "Competitividad del sector bancario en la Unión Europea",
-   "titulo_en": "Competitiveness of the banking sector in the European Union",
-   "informe": null,
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_ES.html",
-   "relaciones": []
-  },
-  {
-   "id": "MTG-PL-2026-12-16-OJ-ITM-V-83",
-   "fecha": "2026-12-16",
-   "lugar": "Estrasburgo",
-   "punto": "V-83",
-   "orden": 30.0,
-   "titulo": "Suspensión de la aplicación de las normas relativas a la responsabilidad ampliada del productor en relación con las pilas y baterías y sus residuos y los envases y residuos de envases (Ómnibus VIII sobre legislación medioambiental)",
-   "titulo_en": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
-   "informe": "A10-0266/2026",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
-   "relaciones": []
-  },
-  {
    "id": "MTG-PL-2026-12-16-OJ-ITM-V-41",
    "fecha": "2026-12-16",
    "lugar": "Estrasburgo",
    "punto": "V-41",
-   "orden": 31.0,
+   "orden": 36.0,
    "titulo": "Simplificación y reducción de la carga de las normas sobre los productos sanitarios y los productos sanitarios para diagnóstico in vitro",
    "titulo_en": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices",
+   "informe": "A10-0326/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-16-OJ-ITM-V-65",
+   "fecha": "2026-12-16",
+   "lugar": "Estrasburgo",
+   "punto": "V-65",
+   "orden": 37.0,
+   "titulo": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia (informe provisional)",
+   "titulo_en": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
+   "informe": "A10-0321/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
+   "relaciones": [
+    {
+     "pais": "IDN",
+     "orientacion": "positiva",
+     "tipo": "tratado",
+     "motivo": "regla: nombra «Indonesia»"
+    }
+   ]
+  },
+  {
+   "id": "MTG-PL-2026-12-16-OJ-ITM-V-34",
+   "fecha": "2026-12-16",
+   "lugar": "Estrasburgo",
+   "punto": "V-34",
+   "orden": 38.0,
+   "titulo": "Acuerdo de Asociación Económica Global entre la Unión Europea e Indonesia",
+   "titulo_en": "EU–Indonesia Comprehensive Economic Partnership Agreement",
    "informe": null,
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
+   "relaciones": [
+    {
+     "pais": "IDN",
+     "orientacion": "positiva",
+     "tipo": "tratado",
+     "motivo": "regla: nombra «Indonesia»"
+    }
+   ]
+  },
+  {
+   "id": "MTG-PL-2026-12-16-OJ-ITM-V-33",
+   "fecha": "2026-12-16",
+   "lugar": "Estrasburgo",
+   "punto": "V-33",
+   "orden": 39.0,
+   "titulo": "Acuerdo de Protección de las Inversiones entre la Unión Europea e Indonesia",
+   "titulo_en": "EU–Indonesia Investment Protection Agreement",
+   "informe": null,
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
+   "relaciones": [
+    {
+     "pais": "IDN",
+     "orientacion": "positiva",
+     "tipo": "tratado",
+     "motivo": "regla: nombra «Indonesia»"
+    }
+   ]
+  },
+  {
+   "id": "MTG-PL-2026-12-16-OJ-ITM-V-40",
+   "fecha": "2026-12-16",
+   "lugar": "Estrasburgo",
+   "punto": "V-40",
+   "orden": 40.0,
+   "titulo": "Convenio de La Haya del año 2000 sobre la protección internacional de los adultos: autorización a determinados Estados miembros a convertirse en parte",
+   "titulo_en": "2000 Hague Convention on the International Protection of Adults: authorisation for certain Member States to become parties",
+   "informe": "A10-0333/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
    "relaciones": []
   },
@@ -247,7 +328,7 @@
    "fecha": "2026-12-16",
    "lugar": "Estrasburgo",
    "punto": "V-64",
-   "orden": 32.0,
+   "orden": 41.0,
    "titulo": "Régimen del arbitrio de los departamentos franceses de ultramar en las regiones ultraperiféricas francesas",
    "titulo_en": "Dock dues scheme in the French outermost regions",
    "informe": "A10-0325/2026",
@@ -255,45 +336,14 @@
    "relaciones": []
   },
   {
-   "id": "MTG-PL-2026-12-16-OJ-ITM-V-40",
-   "fecha": "2026-12-16",
-   "lugar": "Estrasburgo",
-   "punto": "V-40",
-   "orden": 33.0,
-   "titulo": "Convenio de La Haya del año 2000 sobre la protección internacional de los adultos: autorización a determinados Estados miembros a convertirse en parte",
-   "titulo_en": "2000 Hague Convention on the International Protection of Adults: authorisation for certain Member States to become parties",
-   "informe": null,
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
-   "relaciones": []
-  },
-  {
-   "id": "MTG-PL-2026-12-16-OJ-ITM-V-27",
-   "fecha": "2026-12-16",
-   "lugar": "Estrasburgo",
-   "punto": "V-27",
-   "orden": 34.0,
-   "titulo": "Acuerdo UE-Reino Unido con respecto a Gibraltar",
-   "titulo_en": "EU-UK agreement in respect of Gibraltar",
-   "informe": "A10-0320/2026",
-   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
-   "relaciones": [
-    {
-     "pais": "GIB",
-     "orientacion": "positiva",
-     "tipo": "tratado",
-     "motivo": "regla: nombra «Gibraltar»"
-    }
-   ]
-  },
-  {
    "id": "MTG-PL-2026-12-16-OJ-ITM-V-76",
    "fecha": "2026-12-16",
    "lugar": "Estrasburgo",
    "punto": "V-76",
-   "orden": 35.0,
+   "orden": 42.0,
    "titulo": "Recomendación al Consejo sobre las prioridades de la Unión para el septuagésimo primer período de sesiones de la Comisión de la Condición Jurídica y Social de la Mujer de las Naciones Unidas",
    "titulo_en": "Recommendation to the Council on EU priorities for the 71st session of the UN Commission on the Status of Women",
-   "informe": null,
+   "informe": "A10-0330/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
    "relaciones": []
   },
@@ -302,7 +352,7 @@
    "fecha": "2026-12-16",
    "lugar": "Estrasburgo",
    "punto": "V-46",
-   "orden": 36.0,
+   "orden": 43.0,
    "titulo": "Evaluación de los logros alcanzados y las enseñanzas extraídas de las ampliaciones de la Unión desde 2004 por lo que respecta a la ejecución del presupuesto de la Unión",
    "titulo_en": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
    "informe": "A10-0306/2026",
@@ -314,7 +364,7 @@
    "fecha": "2026-12-16",
    "lugar": "Estrasburgo",
    "punto": "V-32",
-   "orden": 37.0,
+   "orden": 44.0,
    "titulo": "Introducción de un mecanismo de registro y solicitud para la aviación",
    "titulo_en": "Introducing a book-and-claim mechanism for aviation",
    "informe": "A10-0318/2026",
@@ -326,10 +376,10 @@
    "fecha": "2026-12-16",
    "lugar": "Estrasburgo",
    "punto": "V-87",
-   "orden": 38.0,
+   "orden": 45.0,
    "titulo": "Sentencia de la Corte Internacional de Justicia sobre Myanmar/Birmania",
    "titulo_en": "The International Court of Justice’s judgment on Myanmar",
-   "informe": null,
+   "informe": "B10-0553/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_ES.html",
    "relaciones": [
     {
@@ -341,11 +391,74 @@
    ]
   },
   {
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-101",
+   "fecha": "2026-12-17",
+   "lugar": "Estrasburgo",
+   "punto": "V-101",
+   "orden": 58.0,
+   "titulo": "Represión de la libertad de prensa y la libertad de expresión en Túnez, en particular los casos de Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies y Mohamed Yousfi",
+   "titulo_en": "The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi",
+   "informe": null,
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "relaciones": [
+    {
+     "pais": "TUN",
+     "orientacion": "neutra",
+     "tipo": "otro",
+     "motivo": "regla: nombra «Tunisia»"
+    }
+   ]
+  },
+  {
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-100",
+   "fecha": "2026-12-17",
+   "lugar": "Estrasburgo",
+   "punto": "V-100",
+   "orden": 59.0,
+   "titulo": "Ataques contra iglesias en Cisjordania y violaciones de la libertad de religión por parte de colonos israelíes",
+   "titulo_en": "Israeli settler attacks on churches in the West Bank and violations of freedom of religion",
+   "informe": null,
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "relaciones": [
+    {
+     "pais": "ISR",
+     "orientacion": "negativa",
+     "tipo": "otro",
+     "motivo": "regla: nombra «Israeli»"
+    },
+    {
+     "pais": "PSE",
+     "orientacion": "positiva",
+     "tipo": "conflicto",
+     "motivo": "regla: víctima de «West Bank»"
+    }
+   ]
+  },
+  {
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-102",
+   "fecha": "2026-12-17",
+   "lugar": "Estrasburgo",
+   "punto": "V-102",
+   "orden": 60.0,
+   "titulo": "Persistencia de la restricción de los derechos de las mujeres e institucionalización del matrimonio infantil en Afganistán mediante la aplicación del Decreto n.º 18",
+   "titulo_en": "The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18",
+   "informe": null,
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "relaciones": [
+    {
+     "pais": "AFG",
+     "orientacion": "negativa",
+     "tipo": "sanciones",
+     "motivo": "regla: nombra «Afghanistan»"
+    }
+   ]
+  },
+  {
    "id": "MTG-PL-2026-12-17-OJ-ITM-V-35",
    "fecha": "2026-12-17",
    "lugar": "Estrasburgo",
    "punto": "V-35",
-   "orden": 47.0,
+   "orden": 61.0,
    "titulo": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea",
    "titulo_en": "EU-Korea Digital Trade Agreement",
    "informe": "A10-0319/2026",
@@ -357,7 +470,7 @@
    "fecha": "2026-12-17",
    "lugar": "Estrasburgo",
    "punto": "V-74",
-   "orden": 48.0,
+   "orden": 62.0,
    "titulo": "Acuerdo sobre Comercio Digital entre la Unión Europea y la República de Corea (Resolución)",
    "titulo_en": "EU-Korea Digital Trade Agreement (Resolution)",
    "informe": "A10-0324/2026",
@@ -365,14 +478,26 @@
    "relaciones": []
   },
   {
-   "id": "MTG-PL-2026-12-17-OJ-ITM-V-44",
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-60",
    "fecha": "2026-12-17",
    "lugar": "Estrasburgo",
-   "punto": "V-44",
-   "orden": 49.0,
-   "titulo": "Necesidad de reforzar la posición de las personas mayores en la Unión Europea haciendo frente a los retos a los que se enfrentan a la hora de acceder a las prestaciones relacionadas con la edad en todos los Estados miembros",
-   "titulo_en": "The need to strengthen the position of older persons in the European Union by addressing the challenges they face in accessing age-related benefits across Member States",
-   "informe": null,
+   "punto": "V-60",
+   "orden": 63.0,
+   "titulo": "Futura revisión del Reglamento sobre la Fiscalía Europea",
+   "titulo_en": "Future revision of the EPPO Regulation",
+   "informe": "A10-0317/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-47",
+   "fecha": "2026-12-17",
+   "lugar": "Estrasburgo",
+   "punto": "V-47",
+   "orden": 64.0,
+   "titulo": "Deliberaciones de la Comisión de Peticiones durante el año 2025",
+   "titulo_en": "Deliberations of the Committee on Petitions in 2025",
+   "informe": "A10-0328/2026",
    "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
    "relaciones": []
   },
@@ -381,7 +506,7 @@
    "fecha": "2026-12-17",
    "lugar": "Estrasburgo",
    "punto": "V-24",
-   "orden": 50.0,
+   "orden": 65.0,
    "titulo": "Relaciones políticas estratégicas con Australia: potencial para unos vínculos más estrechos ante un orden internacional volátil",
    "titulo_en": "Strategic political relations with Australia – potential for deeper ties in the face of a volatile international order",
    "informe": "A10-0307/2026",
@@ -394,6 +519,30 @@
      "motivo": "regla: nombra «Australia»"
     }
    ]
+  },
+  {
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-59",
+   "fecha": "2026-12-17",
+   "lugar": "Estrasburgo",
+   "punto": "V-59",
+   "orden": 66.0,
+   "titulo": "Robótica en Europa: de la investigación y la innovación a la implantación industrial",
+   "titulo_en": "Robotics in Europe: from research and innovation to industrial deployment",
+   "informe": "B10-0548/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "relaciones": []
+  },
+  {
+   "id": "MTG-PL-2026-12-17-OJ-ITM-V-44",
+   "fecha": "2026-12-17",
+   "lugar": "Estrasburgo",
+   "punto": "V-44",
+   "orden": 67.0,
+   "titulo": "Necesidad de reforzar la posición de las personas mayores en la Unión Europea haciendo frente a los retos a los que se enfrentan a la hora de acceder a las prestaciones relacionadas con la edad en todos los Estados miembros",
+   "titulo_en": "The need to strengthen the position of older persons in the European Union by addressing the challenges they face in accessing age-related benefits across Member States",
+   "informe": "B10-0549/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_ES.html",
+   "relaciones": []
   }
  ]
 }
