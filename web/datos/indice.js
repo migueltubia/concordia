@@ -1,12 +1,12 @@
 // Generado por `python -m concordia web`. Ficheros de datos que carga la web.
 window.CONCORDIA_INDICE = {
- "generado": "2026-12-13T20:16:36+00:00",
+ "generado": "2026-12-20T11:17:57+00:00",
  "ficheros": [
   {
    "nombre": "comun",
    "tipo": "comun",
-   "huella": "61a8d31b1e74609e",
-   "bytes": 69109
+   "huella": "719c41e2d33bde64",
+   "bytes": 63917
   },
   {
    "nombre": "arg/2019",
@@ -69,8 +69,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "arg",
    "anio": 2026,
-   "huella": "7a5360db9b97acbd",
-   "bytes": 216668
+   "huella": "27af3827a6b2c981",
+   "bytes": 224336
   },
   {
    "nombre": "bra/2019",
@@ -109,8 +109,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "bra",
    "anio": 2023,
-   "huella": "eec03b1440a96dfa",
-   "bytes": 395676
+   "huella": "df027364083e0150",
+   "bytes": 371424
   },
   {
    "nombre": "bra/2024",
@@ -125,16 +125,16 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "bra",
    "anio": 2025,
-   "huella": "96b8769d5bf7603f",
-   "bytes": 495648
+   "huella": "c04c0673d61a9116",
+   "bytes": 471116
   },
   {
    "nombre": "bra/2026",
    "tipo": "fuente",
    "fuente": "bra",
    "anio": 2026,
-   "huella": "b71904d50a280925",
-   "bytes": 256364
+   "huella": "87cb2fa317312779",
+   "bytes": 273504
   },
   {
    "nombre": "can/2019",
@@ -261,8 +261,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "che",
    "anio": 2026,
-   "huella": "4a1e5d86115e0fca",
-   "bytes": 368120
+   "huella": "b81b68320d005b02",
+   "bytes": 409524
   },
   {
    "nombre": "chl/2019",
@@ -317,7 +317,7 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "chl",
    "anio": 2025,
-   "huella": "7ce2a0a35d480900",
+   "huella": "8d777c89d1187005",
    "bytes": 792264
   },
   {
@@ -325,8 +325,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "chl",
    "anio": 2026,
-   "huella": "53c40cff00ba4762",
-   "bytes": 986652
+   "huella": "1a649f3f85b659dd",
+   "bytes": 1009328
   },
   {
    "nombre": "cze/2019",
@@ -389,8 +389,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "cze",
    "anio": 2026,
-   "huella": "5075bace68fb6029",
-   "bytes": 687260
+   "huella": "193283180f1ecb9d",
+   "bytes": 736872
   },
   {
    "nombre": "deu/2019",
@@ -453,8 +453,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "deu",
    "anio": 2026,
-   "huella": "764166257236c49e",
-   "bytes": 75180
+   "huella": "f4501a82d7f07577",
+   "bytes": 80140
   },
   {
    "nombre": "dnk/2019",
@@ -517,8 +517,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "dnk",
    "anio": 2026,
-   "huella": "770ce5f7ba021fb1",
-   "bytes": 104552
+   "huella": "81c174eac5d9580d",
+   "bytes": 131968
   },
   {
    "nombre": "esp/2012",
@@ -701,8 +701,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "est",
    "anio": 2026,
-   "huella": "8862a3cf957fd5ac",
-   "bytes": 246904
+   "huella": "d7dc1d2f3a737a81",
+   "bytes": 258204
   },
   {
    "nombre": "eup/2019",
@@ -757,16 +757,16 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "eup",
    "anio": 2025,
-   "huella": "5c9a26bc282b507a",
-   "bytes": 1143604
+   "huella": "7417fc108139f23c",
+   "bytes": 1114000
   },
   {
    "nombre": "eup/2026",
    "tipo": "fuente",
    "fuente": "eup",
    "anio": 2026,
-   "huella": "1ad380bffc2f8fb6",
-   "bytes": 1274816
+   "huella": "e03db06811c756fe",
+   "bytes": 1413988
   },
   {
    "nombre": "fin/2019",
@@ -829,8 +829,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "fin",
    "anio": 2026,
-   "huella": "03d78aebe6fa3ec2",
-   "bytes": 126748
+   "huella": "4b6beea9dc3b9e5b",
+   "bytes": 162004
   },
   {
    "nombre": "fra/2019",
@@ -893,8 +893,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "fra",
    "anio": 2026,
-   "huella": "4a35b6b2b9288e11",
-   "bytes": 1772328
+   "huella": "61e3f5908ce79e66",
+   "bytes": 1807972
   },
   {
    "nombre": "gbr/2016",
@@ -981,8 +981,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "gbr",
    "anio": 2026,
-   "huella": "6c285a3c21926c64",
-   "bytes": 200184
+   "huella": "e0ee1393cf70aa55",
+   "bytes": 205332
   },
   {
    "nombre": "irl/2019",
@@ -1045,8 +1045,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "irl",
    "anio": 2026,
-   "huella": "ffffd749b471c060",
-   "bytes": 155232
+   "huella": "b489d3e00512e77b",
+   "bytes": 160984
   },
   {
    "nombre": "mex/2019",
@@ -1173,8 +1173,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "nld",
    "anio": 2026,
-   "huella": "67e1889e83f43875",
-   "bytes": 3143968
+   "huella": "28cdd0e71cbd17be",
+   "bytes": 3261092
   },
   {
    "nombre": "nor/2019",
@@ -1237,8 +1237,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "nor",
    "anio": 2026,
-   "huella": "e5ac701ec9c5a49a",
-   "bytes": 430716
+   "huella": "74b2a32262154344",
+   "bytes": 441960
   },
   {
    "nombre": "onu/1946",
@@ -1941,8 +1941,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "pol",
    "anio": 2026,
-   "huella": "53827f5f32caea8f",
-   "bytes": 754508
+   "huella": "e0b53a10c6d6fc61",
+   "bytes": 792336
   },
   {
    "nombre": "swe/2019",
@@ -2005,8 +2005,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "swe",
    "anio": 2026,
-   "huella": "cceda65e5f277647",
-   "bytes": 552192
+   "huella": "40ab15f583b7bd34",
+   "bytes": 556500
   },
   {
    "nombre": "ukr/2019",
@@ -2069,8 +2069,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "ukr",
    "anio": 2026,
-   "huella": "8886aba34f24dfdb",
-   "bytes": 582780
+   "huella": "f2a94bbed7d8266c",
+   "bytes": 582784
   },
   {
    "nombre": "usa/2001",
@@ -2277,8 +2277,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "usa",
    "anio": 2026,
-   "huella": "3378ed3082ccfab6",
-   "bytes": 197856
+   "huella": "c6d354bbc4a6c1ee",
+   "bytes": 206788
   },
   {
    "nombre": "mundo/1946",
@@ -2837,16 +2837,16 @@ window.CONCORDIA_INDICE = {
    "nombre": "mundo/2026",
    "tipo": "mundo",
    "anio": 2026,
-   "huella": "3ad4823db5c2a4d9",
-   "bytes": 383330
+   "huella": "62259fbe751947e5",
+   "bytes": 390858
   }
  ],
  "avisos": {
   "chl": {
    "motivo": "error",
    "detalle": "HTTPError: HTTP Error 403: Forbidden (https://tramitacion.senado.cl/wspublico/tramitacion.php?fecha=25/11/2026)",
-   "fecha": "2026-12-13T20:09:55+00:00",
-   "ultimos_datos": "2026-12-02"
+   "fecha": "2026-12-20T11:12:35+00:00",
+   "ultimos_datos": "2026-12-16"
   }
  }
 };
