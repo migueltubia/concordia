@@ -1,11 +1,11 @@
 // Generado por `python -m concordia web`. Ficheros de datos que carga la web.
 window.CONCORDIA_INDICE = {
- "generado": "2026-12-20T11:17:57+00:00",
+ "generado": "2026-12-27T12:18:14+00:00",
  "ficheros": [
   {
    "nombre": "comun",
    "tipo": "comun",
-   "huella": "719c41e2d33bde64",
+   "huella": "eaf8b9cd71d77fdf",
    "bytes": 63917
   },
   {
@@ -69,8 +69,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "arg",
    "anio": 2026,
-   "huella": "27af3827a6b2c981",
-   "bytes": 224336
+   "huella": "c601c14d8de7e57b",
+   "bytes": 224268
   },
   {
    "nombre": "bra/2019",
@@ -133,8 +133,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "bra",
    "anio": 2026,
-   "huella": "87cb2fa317312779",
-   "bytes": 273504
+   "huella": "9b403ca1f91b938f",
+   "bytes": 275308
   },
   {
    "nombre": "can/2019",
@@ -325,8 +325,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "chl",
    "anio": 2026,
-   "huella": "1a649f3f85b659dd",
-   "bytes": 1009328
+   "huella": "d602a5f61c261558",
+   "bytes": 1030424
   },
   {
    "nombre": "cze/2019",
@@ -389,8 +389,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "cze",
    "anio": 2026,
-   "huella": "193283180f1ecb9d",
-   "bytes": 736872
+   "huella": "9073d110f1a3cdb3",
+   "bytes": 738648
   },
   {
    "nombre": "deu/2019",
@@ -981,7 +981,7 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "gbr",
    "anio": 2026,
-   "huella": "e0ee1393cf70aa55",
+   "huella": "83447f0210d71541",
    "bytes": 205332
   },
   {
@@ -2061,7 +2061,7 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "ukr",
    "anio": 2025,
-   "huella": "87cf78ee6a8c15ab",
+   "huella": "fe7b820d0fda3ded",
    "bytes": 794500
   },
   {
@@ -2069,8 +2069,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "ukr",
    "anio": 2026,
-   "huella": "f2a94bbed7d8266c",
-   "bytes": 582784
+   "huella": "8aa08673516eb662",
+   "bytes": 599616
   },
   {
    "nombre": "usa/2001",
@@ -2277,8 +2277,8 @@ window.CONCORDIA_INDICE = {
    "tipo": "fuente",
    "fuente": "usa",
    "anio": 2026,
-   "huella": "c6d354bbc4a6c1ee",
-   "bytes": 206788
+   "huella": "7f66df4b8426e981",
+   "bytes": 209716
   },
   {
    "nombre": "mundo/1946",
@@ -2837,16 +2837,22 @@ window.CONCORDIA_INDICE = {
    "nombre": "mundo/2026",
    "tipo": "mundo",
    "anio": 2026,
-   "huella": "62259fbe751947e5",
-   "bytes": 390858
+   "huella": "e9ff111e429e8dcd",
+   "bytes": 391138
   }
  ],
  "avisos": {
+  "che": {
+   "motivo": "error",
+   "detalle": "HTTPError: HTTP Error 403: Forbidden (https://ws.parlament.ch/odata.svc/Session?$format=json&$select=ID,SessionName,StartDate,EndDate&$filter=Language%20eq%20'FR'%20and%20EndDate%20ge%20datetime'2019-01-01T00:00:00'&$orderby=StartDate)",
+   "fecha": "2026-12-27T11:46:18+00:00",
+   "ultimos_datos": "2026-12-18"
+  },
   "chl": {
    "motivo": "error",
-   "detalle": "HTTPError: HTTP Error 403: Forbidden (https://tramitacion.senado.cl/wspublico/tramitacion.php?fecha=25/11/2026)",
-   "fecha": "2026-12-20T11:12:35+00:00",
-   "ultimos_datos": "2026-12-16"
+   "detalle": "HTTPError: HTTP Error 403: Forbidden (https://tramitacion.senado.cl/wspublico/tramitacion.php?fecha=21/12/2026)",
+   "fecha": "2026-12-27T12:13:22+00:00",
+   "ultimos_datos": "2026-12-23"
   }
  }
 };
