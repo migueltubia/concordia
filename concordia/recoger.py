@@ -123,8 +123,12 @@ def guardar(con, fuente, asuntos, votaciones, anios=None):
     con.commit()
 
 
-def recoger(con, fuentes=None, completo=False, log=print):
-    """Ejecuta los conectores. Devuelve {fuente: años tocados}."""
+def recoger(con, fuentes=None, completo=False, log=print, con_plazo=False):
+    """Ejecuta los conectores. Devuelve {fuente: años tocados}.
+
+    Con `con_plazo`, a cada fuente se le corta al llegar a sus minutos máximos (Fuente.minutos) y se anota como
+    fallida; lo que ya había guardado se queda.
+    """
     tocados = {}
     for codigo, fuente in FUENTES.items():
         if fuentes and codigo not in fuentes:
@@ -134,18 +138,21 @@ def recoger(con, fuentes=None, completo=False, log=print):
         ctx = Contexto(con, fuente, completo=completo, log=log)
         inicio = time.time()
         log(f"-- {fuente.nombre} ({codigo})")
+        http_util.poner_plazo(fuente.minutos * 60 if con_plazo else None)
         try:
             modulo(codigo).recoger(ctx)
             ctx.poner_marca("ultimo_ok", _ahora())
             ctx.poner_marca("error", None)
             log(f"   {ctx.n_votaciones} votaciones y {ctx.n_asuntos} asuntos en {time.time() - inicio:.0f} s")
-        except Exception as e:  # una fuente caída no para a las demás
+        except (Exception, http_util.TiempoAgotado) as e:  # una fuente caída no para a las demás
             con.rollback()
             motivo = "bloqueada" if isinstance(e, http_util.Bloqueada) else "error"
             ctx.poner_marca("error", {"motivo": motivo, "detalle": f"{type(e).__name__}: {e}"[:300], "fecha": _ahora()})
             log(f"   ! {fuente.corto}: {type(e).__name__}: {e}")
             if motivo == "error":
                 log("   " + traceback.format_exc().strip().splitlines()[-3])
+        finally:
+            http_util.poner_plazo(None)
         con.commit()
         if ctx.anios:
             tocados[codigo] = ctx.anios

@@ -3,13 +3,14 @@
 Voteview (Lewis, Poole, Rosenthal, Boche, Rudkin y Sonnet; UCLA) publica un CSV por Congreso y cámara
 con cada votación nominal, el voto de cada congresista y su partido, desde 1789, y lo actualiza a
 diario. Un Congreso dura dos años (el 119 es 2025-2026). Los cerrados se descargan una vez; el actual se
-revisa en cada recogida.
+revisa en cada recogida, y el anterior también durante sus primeros dos meses, por si llega algo tarde.
 """
 
 import csv
 import io
 import re
-from datetime import date
+import urllib.error
+from datetime import date, timedelta
 
 from .modelo import Asunto, Fuente, Votacion
 
@@ -23,6 +24,7 @@ FUENTE = Fuente(
     notas="Voto de cada congresista. Se recoge desde 2001 (107.º Congreso); Voteview tiene todo el histórico.",
 )
 
+MARGEN_CIERRE = 60  # días que se sigue revisando un Congreso después de terminar
 BASE = "https://voteview.com/static/data/out"
 PARTIDO = {"100": "D", "200": "R"}
 CAMARA = {"House": ("H", "usa-h"), "Senate": ("S", "usa-s")}
@@ -46,6 +48,11 @@ PREFIJOS = [
 
 def congreso_de(anio):
     return (anio - 1789) // 2 + 1
+
+
+def congreso_en(dia):
+    """Congreso en funciones ese día: cambia el 3 de enero de los años impares."""
+    return congreso_de(dia.year) - (1 if dia.year % 2 and (dia.month, dia.day) < (1, 3) else 0)
 
 
 def ordinal(n):
@@ -114,6 +121,17 @@ def _nombre(bioname, estado):
     return f"{partes[1]} {apellido}".strip() + (f" ({estado})" if estado else "") if len(partes) > 1 else apellido
 
 
+def _rollcalls(ctx, letra, congreso, actual):
+    """Votaciones de una cámara. Al empezar un Congreso, Voteview tarda en publicar su fichero: aún no hay ninguna."""
+    try:
+        return _csv(ctx, f"{letra}{congreso:03d}_rollcalls", actual)
+    except urllib.error.HTTPError as e:
+        if e.code == 404 and congreso > congreso_en(date.today() - timedelta(days=MARGEN_CIERRE)):
+            ctx.log(f"   {congreso}.º Congreso ({letra}): todavía sin fichero de votaciones")
+            return []
+        raise
+
+
 def titulos_congreso(ctx, congreso, actual):
     """Título de cada proyecto con todas las votaciones del Congreso en las dos cámaras (no solo las que entran en
     esta recogida): el de su última votación final; si no la hay, el de otra que no sea enmienda. El de una
@@ -121,7 +139,7 @@ def titulos_congreso(ctx, congreso, actual):
     proyecto, y solo vale si no hay otro."""
     mejor = {}
     for camara, (letra, _) in CAMARA.items():
-        for r in _csv(ctx, f"{letra}{congreso:03d}_rollcalls", actual):
+        for r in _rollcalls(ctx, letra, congreso, actual):
             numero, desc = r["bill_number"].strip(), (r["vote_desc"] or "").strip()
             if r["chamber"] != camara or not numero or not desc:
                 continue
@@ -139,15 +157,15 @@ def cargar_congreso(ctx, congreso, camara, actual, desde_fecha=None, titulos=Non
     titulos = titulos or {}
     letra, codigo_camara = CAMARA[camara]
     base = f"{letra}{congreso:03d}"
+    rollcalls = [r for r in _rollcalls(ctx, letra, congreso, actual)
+                 if r["chamber"] == camara and (not desde_fecha or r["date"] >= desde_fecha)]
+    if not rollcalls:
+        return
     miembros = {}
     for m in _csv(ctx, f"{base}_members", actual):
         if m["chamber"] != camara:
             continue
         miembros[m["icpsr"]] = (_nombre(m["bioname"], m["state_abbrev"]), PARTIDO.get(m["party_code"], "I"))
-    rollcalls = [r for r in _csv(ctx, f"{base}_rollcalls", actual)
-                 if r["chamber"] == camara and (not desde_fecha or r["date"] >= desde_fecha)]
-    if not rollcalls:
-        return
     quiero = {r["rollnumber"] for r in rollcalls}
     votos = {}
     for v in _csv(ctx, f"{base}_votes", actual):
@@ -189,10 +207,11 @@ def cargar_congreso(ctx, congreso, camara, actual, desde_fecha=None, titulos=Non
 
 
 def recoger(ctx):
-    actual = congreso_de(date.today().year)
+    hoy = date.today()
+    actual, abierto = congreso_en(hoy), congreso_en(hoy - timedelta(days=MARGEN_CIERRE))
     cerrados = set(ctx.marca("cerrados", []))
     for congreso in range(congreso_de(ctx.desde), actual + 1):
-        es_actual = congreso == actual
+        es_actual = congreso >= abierto
         if not es_actual and congreso in cerrados and not ctx.completo:
             continue
         desde_fecha = None

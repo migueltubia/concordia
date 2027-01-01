@@ -29,6 +29,7 @@ class Fuente:
     # El texto de cada votación acaba en « · <proyecto>» y un asunto puede reunir varios proyectos (Curia Vista):
     # la decisiva es la votación final del principal, el primero que se vota, no la del último.
     proyecto_en_texto: bool = False
+    minutos: int = 30    # tiempo máximo en la actualización automática: una web colgada no para a las demás fuentes
 
 
 @dataclass

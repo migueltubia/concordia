@@ -34,7 +34,7 @@ def actualizar(fuentes=None, limite_fichas=300, ia=True, log=print):
     tocados = defaultdict(set)
 
     log("== Recogida")
-    _sumar(tocados, recoger(con, fuentes=fuentes, log=log))
+    _sumar(tocados, recoger(con, fuentes=fuentes, log=log, con_plazo=True))
     if not fuentes or "eup" in fuentes:
         log("-- Parlamento Europeo: próximas votaciones")
         try:

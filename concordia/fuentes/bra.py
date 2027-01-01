@@ -27,6 +27,7 @@ PDL nace en el pleno, el asunto es el PDL que cita la descripción. Títulos (em
 import csv
 import json
 import re
+import urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
@@ -313,7 +314,15 @@ def _principal(props):
 
 def camara(ctx, anio, actual, desde_fecha, vistos):
     """Votaciones del pleno de la Cámara de un año (desde `desde_fecha` si se da)."""
-    with _abierta(ctx, "votacoes", anio, actual) as f:
+    try:
+        fichero = _abierta(ctx, "votacoes", anio, actual)
+    except urllib.error.HTTPError as e:
+        hoy = date.today()
+        if e.code == 404 and anio == hoy.year and hoy.month <= 3:  # el pleno empieza en febrero
+            ctx.log(f"   Cámara {anio}: todavía sin fichero de votaciones")
+            return
+        raise
+    with fichero as f:
         pleno = [r for r in csv.DictReader(f, delimiter=";") if r["siglaOrgao"] == "PLEN" and r["data"][:4] == str(anio)]
     props = {}
     with _abierta(ctx, "votacoesProposicoes", anio, actual) as f:

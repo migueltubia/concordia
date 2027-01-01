@@ -61,6 +61,7 @@ API = "https://data.stortinget.no/eksport"
 SAK = "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak"
 INTERVALO = 0.7            # segundos entre peticiones (la API admite unas 100 por minuto)
 PRESUPUESTO_MIN = int(os.environ.get("CONCORDIA_NOR_MINUTOS") or 40)  # minutos por recogida
+FUENTE.minutos = PRESUPUESTO_MIN + 10  # se para sola antes; el máximo general es menor
 POR_LOTE = 40              # sak por guardado
 MAX_FALLOS = 20            # sak que no se pueden descargar antes de dar la API por caída
 SENTIDO = {2: "si", 3: "no", 1: "no_vota"}  # voteringsresultat: 1 ikke_tilstede, 2 for, 3 mot

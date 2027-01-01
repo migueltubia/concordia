@@ -484,9 +484,8 @@ def _refs(s):
 def recoger(ctx):
     legs = dict(LEGISLATURAS)
     siguiente = max(legs) + 1
-    while _existe(ctx, siguiente):  # legislatura nueva tras unas elecciones
+    if _existe(ctx, siguiente):  # legislatura nueva tras unas elecciones
         legs[siguiente] = None
-        siguiente += 1
     actual = max(legs)
     cerradas = set(ctx.marca("cerradas", []))
     ultimos = ctx.marca("ultimo", {})
